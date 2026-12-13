@@ -484,17 +484,17 @@ export default function Home() {
             {/* <span class="why-number">01</span> */} 
             <img className="why-number" src="/Nasr/assets/comin.png" alt="" />
             <div><h3>{benefits.items.communication.title}</h3><p>{benefits.items.communication.description}</p></div>
-            <span className="why-check" aria-hidden="true">↗</span>
+            {/* <span className="why-check" aria-hidden="true">↗</span> */}
           </article>
           <article className="why-item">
             <img className="why-number" src="/Nasr/assets/time.png" alt="" />
             <div><h3>{benefits.items.delivery.title}</h3><p>{benefits.items.delivery.description}</p></div>
-            <span className="why-check" aria-hidden="true">↗</span>
+            {/* <span className="why-check" aria-hidden="true">↗</span> */}
           </article>
           <article className="why-item">
             <img className="why-number" src="/Nasr/assets/code.png" alt="" />
             <div><h3>{benefits.items.code.title}</h3><p>{benefits.items.code.description}</p></div>
-            <span className="why-check" aria-hidden="true">↗</span>
+            {/* <span className="why-check" aria-hidden="true">↗</span> */}
           </article>
         </div>
       </div>

@@ -10,7 +10,7 @@ export const projects = [
 
 export const messages = {
   en: {
-    title: "Alireza Nasri | Full Stack & Django Developer",,
+    title: "Alireza Nasri | Full Stack & Django Developer",
     loading: "CREATING SOMETHING AMAZING",
     nav: {
       home: "Home",

@@ -1,6 +1,51 @@
 import "./tailwind.css";
 import "./styles.css";
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://alirezanasrina.github.io/Nasr/#profile",
+  url: "https://alirezanasrina.github.io/Nasr/",
+  name: "Alireza Nasri Portfolio",
+
+  mainEntity: {
+    "@type": "Person",
+    "@id": "https://alirezanasrina.github.io/Nasr/#person",
+
+    name: "Alireza Nasri",
+    alternateName: ["Alireza Nasr", "علیرضا نصری"],
+
+    url: "https://alirezanasrina.github.io/Nasr/",
+
+    image: "https://alirezanasrina.github.io/Nasr/assets/aliimg.png",
+
+    jobTitle: "Web Developer",
+
+    description:
+      "Web developer specializing in Python, Django, React, Next.js and modern web application development.",
+
+    knowsAbout: [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Web Development",
+      "Backend Development",
+      "Frontend Development"
+    ],
+
+    sameAs: [
+      "https://www.linkedin.com/in/alireza-nasr/",
+      "https://github.com/Alli1378",
+      "https://instagram.com/Allirezanasri"
+    ]
+  }
+};
+
+
 export const metadata = {
   metadataBase: new URL(
     "https://alirezanasrina.github.io/Nasr/"
@@ -84,7 +129,18 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body className="site-background min-h-screen overflow-x-hidden bg-ink font-sans text-white antialiased">{children}</body>
+     <body className="site-background min-h-screen overflow-x-hidden bg-ink font-sans text-white antialiased">
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+
+        {children}
+
+      </body>
     </html>
   );
 }

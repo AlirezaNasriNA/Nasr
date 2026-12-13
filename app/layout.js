@@ -2,14 +2,67 @@ import "./tailwind.css";
 import "./styles.css";
 
 export const metadata = {
-  title: "Alireza Nasr | Web Developer",
-  icons: {
-  icon: "/Nasr/assets/logo.png",
-},
-  description:
-    "Alireza Nasr — web developer crafting fast, accessible and delightful digital experiences.",
-};
+  metadataBase: new URL(
+    "https://alirezanasrina.github.io/Nasr/"
+  ),
 
+  title: "Alireza Nasr | Full Stack & Django Developer",
+
+  description:
+    "Alireza Nasr is a full-stack web developer specializing in Python, Django, React, Next.js and scalable web applications. Explore projects, skills and professional services.",
+
+  authors: [{ name: "Alireza Nasr" }],
+
+  creator: "Alireza Nasr",
+
+  alternates: {
+    canonical: "https://alirezanasrina.github.io/Nasr/",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  icons: {
+    icon: "/Nasr/assets/logo.png",
+  },
+
+  openGraph: {
+    title: "Alireza Nasr | Full Stack & Django Developer",
+
+    description:
+      "Explore Alireza Nasr's portfolio, web development skills and projects.",
+
+    url: "https://alirezanasrina.github.io/Nasr/",
+
+    siteName: "Alireza Nasr Portfolio",
+
+    locale: "en_US",
+
+    type: "website",
+
+    images: [
+      {
+        url: "https://alirezanasrina.github.io/Nasr/assets/aliimg.png",
+        alt: "Alireza Nasr - Web Developer",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title: "Alireza Nasr | Web Developer",
+
+    description:
+      "Full-stack web developer specializing in Django and Next.js.",
+
+    images: [
+      "https://alirezanasrina.github.io/Nasr/assets/aliimg.png",
+    ],
+  },
+};
 export const viewport = {
   width: "device-width",
   initialScale: 1,

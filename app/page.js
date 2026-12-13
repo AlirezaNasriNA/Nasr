@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { messages, projects } from "./portfolio-content";
+import {FallingLeaves} from "falling-leaves/react"
+import { SnowOverlay } from 'react-snow-overlay';
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "/Nasr";
 const navSections = ["home", "skills", "why", "projects"];
@@ -211,6 +213,9 @@ export default function Home() {
 
   return (
     <>
+    <FallingLeaves fullScreen shapes={["oak","maple"]}/>
+    {/* <SnowOverlay /> */}
+
 {preloaderStage !== "hidden" && (
 <div
   id="preloader"

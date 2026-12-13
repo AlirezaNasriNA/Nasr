@@ -386,7 +386,7 @@ export default function Home() {
       
         <div>
           <a
-          href="https://github.com/Alli1378"
+          href="https://github.com/AlirezaNasriNA"
           aria-label={hero.links[3]}
           target="_blank"
           className="rounded-full bg-[rgba(151,71,255,.09)] flex items-center justify-center border-2 border-[rgba(151,71,255,.15)]

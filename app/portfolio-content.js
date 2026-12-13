@@ -10,7 +10,7 @@ export const projects = [
 
 export const messages = {
   en: {
-    title: "Alireza Nasr | Web Developer",
+    title: "Alireza Nasri | Full Stack & Django Developer",,
     loading: "CREATING SOMETHING AMAZING",
     nav: {
       home: "Home",
@@ -29,9 +29,9 @@ export const messages = {
     hero: {
       greeting: "HELLO, I'M",
       name: "Alireza Nasri",
-      role: "Web Developer",
-      statement: " crafting fast, accessible and delightful experiences.",
-      description: "Building modern web applications with a passion for performance, clean architecture, and delightful user experiences.",
+      role: "Full Stack Web Developer",
+      statement: " building modern and scalable web applications.",
+      description: "I specialize in Python, Django, React and Next.js, building responsive websites, REST APIs and scalable web applications with a focus on performance and security.",
       portrait: "Illustrated portrait of Alireza Nasri",
       availability: "Available for new projects",
       cleanCode: "Clean code",
@@ -40,13 +40,13 @@ export const messages = {
     },
     skills: {
       kicker: "WHAT I DO",
-      heading: ["Core", "Expertise"],
-      description: "From the first line of code to a reliable production deployment.",
+      heading: ["Web Development", "Expertise"],
+      description: "Backend and frontend development with Python, Django, React, Next.js and PostgreSQL.",
       level: "Level",
       items: {
-        backend: { title: "Back End", description: "I design dependable server-side systems, APIs, and data flows that keep applications secure and maintainable." },
-        frontend: { title: "Front End", description: "I turn product ideas into responsive interfaces with thoughtful details, accessibility, and smooth interactions." },
-        devops: { title: "DevOps", description: "I work with deployment workflows and server infrastructure to make releases repeatable and applications dependable." },
+        backend: { title: "Backend Development", description: "I design dependable server-side systems, APIs, and data flows that keep applications secure and maintainable." },
+        frontend: { title: "Frontend Development", description: "I turn product ideas into responsive interfaces with thoughtful details, accessibility, and smooth interactions." },
+        devops: { title: "DevOps & Deployment", description: "I work with deployment workflows and server infrastructure to make releases repeatable and applications dependable." },
       },
     },
     benefits: {
@@ -127,12 +127,12 @@ export const messages = {
     },
     footer: {
       line: "Designed with purpose. Built with care.",
-      rights: "Alireza Nasr. All rights reserved.",
+      rights: "Alireza Nasri. All rights reserved.",
       backToTop: "Back to top",
     },
   },
   fa: {
-    title: "علیرضا نصری | توسعه‌دهندهٔ وب",
+    title: "علیرضا نصری | برنامه نویس فول استک و جنگو",
     loading: "در حال آماده‌سازی سایت",
     nav: {
       home: "خانه",
@@ -151,9 +151,9 @@ export const messages = {
     hero: {
       greeting: "سلام، من",
       name: "علیرضا نصری",
-      role: "توسعه‌دهندهٔ وب",
-      statement: " هستم و تجربه‌های دیجیتال سریع، دسترس‌پذیر و دل‌نشین می‌سازم.",
-      description: "وب‌اپلیکیشن‌های مدرن را با تمرکز بر سرعت، معماری تمیز و تجربهٔ کاربری دل‌نشین می‌سازم.",
+      role: "برنامه‌نویس فول استک",
+      statement: " هستم و وب‌سایت‌ها و نرم‌افزارهای تحت وب توسعه می‌دهم.",
+      description: "در زمینه توسعه وب با پایتون، جنگو، React و Next.js فعالیت می‌کنم و وب‌سایت‌های اختصاصی، API و وب‌اپلیکیشن‌های مقیاس‌پذیر طراحی و توسعه می‌دهم.",
       portrait: "تصویر علیرضانصری",
       availability: "آمادهٔ همکاری در پروژه‌های جدید",
       cleanCode: "کد تمیز",
@@ -162,8 +162,8 @@ export const messages = {
     },
     skills: {
       kicker: "زمینه‌های کاری",
-      heading: ["مهارت‌های", "اصلی"],
-      description: "از اولین خط کد تا استقرار مطمئن در محیط عملیاتی.",
+      heading: ["مهارت‌های", "توسعه وب"],
+      description: "توسعه بک‌اند و فرانت‌اند با پایتون، جنگو، React، Next.js و PostgreSQL.",
       level: "سطح",
       items: {
         backend: { title: "بک‌اند", description: "سامانه‌های سمت سرور، رابط‌های برنامه‌نویسی و جریان‌های داده را طوری طراحی می‌کنم که برنامه‌ها امن و قابل‌نگهداری باشند." },
@@ -249,7 +249,7 @@ export const messages = {
     },
     footer: {
       line: "با هدف طراحی شده و با دقت ساخته شده است.",
-      rights: "علیرضا نصر. همهٔ حقوق محفوظ است.",
+      rights: "علیرضا نصری. همهٔ حقوق محفوظ است.",
       backToTop: "بازگشت به بالا",
     },
   },
